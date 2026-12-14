@@ -1,1 +1,66 @@
-a
+[
+  {
+    "id": "https://filmmakinesi.to",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://filmmakinesi.to/uploads/logo/4655823-logo.png",
+    "slot": 1
+  },
+    {
+    "id": "https://webteizle.info",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+    {
+    "id": "https://www.dizibox.live",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+    {
+    "id": "https://dizilla.la",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+    {
+    "id": "https://www.hdfilmcehennemi.nl",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+    {
+    "id": "https://infilmizle.com/",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+    {
+    "id": "ztmY_cCtUl0",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+    {
+    "id": "ztmY_cCtUl0",
+    "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+    "category": "canli",
+    "channel": "SÖZCÜ Televizyonu",
+    "thumb": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault_live.jpg",
+    "slot": 1
+  },
+]
